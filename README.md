@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Shahriyor
 
-Frontend developer with a growing focus on finance and fintech.
+Frontend developer with a growing focus on finance
 
 - 🎓 Studying Finance at Westminster International University in Tashkent (WIUT)
 - 💼 Frontend Developer at DAS-UTY
